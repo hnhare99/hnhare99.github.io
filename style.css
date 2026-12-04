@@ -228,3 +228,15 @@ footer .sep { color: var(--lilac); margin: 0 .4rem; }
   .headshot-ring { order: -1; justify-self: start; }
   .headshot { width: 160px; height: 160px; }
 }
+
+/* Email button */
+.contact li a.email-btn {
+  margin: 0; background: var(--grad); color: #fff; border: none;
+  padding: .45rem 1.1rem; box-shadow: 0 4px 14px rgba(91, 42, 134, .3);
+}
+.contact li a.email-btn:hover { color: #fff; transform: translateY(-1px); }
+.contact li a.email-btn svg { stroke: #fff; }
+
+/* Keep footer at the bottom on tall screens */
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
